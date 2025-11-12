@@ -25,7 +25,7 @@ app.get('/', (req, res) => {
   res.send('Hello Siuuu!');
 });
 
-mongoose.connect('mongodb+srv://diego_db_user:afB7s1AK96fIAUKm@georef-map.vfu1gpa.mongodb.net/?retryWrites=true&w=majority&appName=georef-map')
+mongoose.connect('mongodb+srv://valadezrafael14_db_user:Negro223@clusterdeburra.ai1c17g.mongodb.net/?appName=ClusterdeBurra')
 .then(() => {
     console.log('Conexión a MongoDB exitosa');
 })
