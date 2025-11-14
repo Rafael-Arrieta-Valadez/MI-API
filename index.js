@@ -22,7 +22,7 @@ setupSwagger(app);
 routerApi(app);
 
 app.get('/', (req, res) => {
-  res.send('Hello Siuuu!');
+  res.send('Hello');
 });
 
 mongoose.connect('mongodb+srv://valadezrafael14_db_user:Negro223@clusterdeburra.ai1c17g.mongodb.net/?appName=ClusterdeBurra')

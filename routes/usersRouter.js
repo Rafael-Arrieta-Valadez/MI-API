@@ -105,13 +105,13 @@ router.get('/:id', async (req, res) => {
  *                 example: "1"
  *               name:
  *                 type: string
- *                 example: "Taylor Swift"
+ *                 example: "Rafa"
  *               username:
  *                 type: string
- *                 example: "swifty"
+ *                 example: "OUYEA"
  *               password:
  *                 type: string
- *                 example: "password123"
+ *                 example: "123"
  *     responses:
  *       201:
  *         description: Usuario creado exitosamente
